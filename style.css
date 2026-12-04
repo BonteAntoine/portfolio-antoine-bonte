@@ -72,14 +72,26 @@ img { display: block; max-width: 100%; }
   display: flex;
   align-items: center;
   border-bottom: 1px solid transparent;
-  transition: background var(--transition), border-color var(--transition), backdrop-filter var(--transition);
+  transition: border-color var(--transition);
 }
 
-.nav.scrolled {
+/* Blur lives on a pseudo-element: a backdrop-filter on .nav itself would make it
+   the containing block of the fixed mobile menu (menu squeezed to 68px). */
+.nav::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background: transparent;
+  transition: background var(--transition);
+}
+
+.nav.scrolled { border-bottom-color: var(--border); }
+.nav.scrolled::before {
   background: rgba(8,13,23, 0.88);
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
-  border-bottom-color: var(--border);
 }
 
 .nav__inner {
@@ -1421,3 +1433,45 @@ img { display: block; max-width: 100%; }
   .contact__info { justify-content: flex-start; }
   .exp-card__achievements li, .project-card__list li { break-inside: avoid; }
 }
+
+/* ══════════════════════ LANG SWITCH (FR / EN) ══ */
+.nav__links { margin-left: auto; }
+.nav__lang {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  margin-left: 14px;
+  padding: 3px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--surface);
+  font-family: var(--mono);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+}
+.nav__lang-opt {
+  padding: 5px 9px;
+  border-radius: 999px;
+  line-height: 1;
+  color: var(--text-muted);
+  transition: color var(--transition), background var(--transition);
+}
+a.nav__lang-opt:hover { color: var(--text); background: var(--surface-2); }
+.nav__lang-opt.is-active { color: var(--blue); background: var(--blue-glow); }
+
+/* ══════════════════════ CENTRES D'INTÉRÊT ══ */
+.edu__interests-title { margin: 32px 0 6px; }
+.interests__lead { font-size: 0.9rem; color: var(--text-muted); margin-bottom: 12px; }
+
+@media (max-width: 900px) {
+  .nav__links { margin-left: 0; }
+  .nav__lang { margin-left: auto; margin-right: 12px; }
+}
+@media print {
+  .edu__interests-title { margin: 8px 0 2px; }
+  .interests__lead { font-size: 8.5pt; margin-bottom: 4px; }
+}
+
+/* EN: typed specialty comes before the static word ("Java / Spring Engineer") */
+.hero__role--suffix .hero__cursor { margin-left: -8px; }

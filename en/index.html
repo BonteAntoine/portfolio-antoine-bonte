@@ -1,0 +1,966 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Antoine Bonte — Full-cycle Java / Spring engineer with 9+ years of experience. High-traffic e-commerce microservices, 8 countries, GCP, €3.7M/year revenue impact. Freelance, based in Lille, France." />
+  <meta name="keywords" content="Java engineer, Spring Boot, freelance backend developer, Lille, France, microservices, GCP, Kubernetes, ArgoCD, GraphQL, Reach5, e-commerce, Kiabi" />
+  <meta name="author" content="Antoine Bonte" />
+  <meta property="og:title" content="Antoine Bonte | Full-Cycle Java / Spring Engineer" />
+  <meta property="og:description" content="9+ years of Java/Spring. 3+ years at Kiabi: loyalty, payments, orders, GDPR, 8 countries. €3.7M/year revenue impact. Available for freelance missions." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="en_GB" />
+  <meta property="og:locale:alternate" content="fr_FR" />
+  <title>Antoine Bonte | Full-Cycle Java / Spring Engineer</title>
+  <link rel="alternate" hreflang="fr" href="https://bonteantoine.github.io/portfolio-antoine-bonte/" />
+  <link rel="alternate" hreflang="en" href="https://bonteantoine.github.io/portfolio-antoine-bonte/en/" />
+  <link rel="alternate" hreflang="x-default" href="https://bonteantoine.github.io/portfolio-antoine-bonte/" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="#hero" class="nav__logo">
+        <span class="logo-bracket">&lt;</span>AB<span class="logo-bracket">/&gt;</span>
+      </a>
+      <ul class="nav__links" id="navLinks">
+        <li><a href="#about"      class="nav__link">About</a></li>
+        <li><a href="#skills"     class="nav__link">Skills</a></li>
+        <li><a href="#experience" class="nav__link">Experience</a></li>
+        <li><a href="#ai"         class="nav__link">AI &amp; Projects</a></li>
+        <li><a href="#education"  class="nav__link">Education</a></li>
+        <li><a href="#contact" class="nav__cta btn btn--primary">Contact me</a></li>
+      </ul>
+      <div class="nav__lang" role="group" aria-label="Site language">
+        <a class="nav__lang-opt" href="../" hreflang="fr" lang="fr" title="Version française">FR</a>
+        <span class="nav__lang-opt is-active" aria-current="page">EN</span>
+      </div>
+      <button class="nav__burger" id="navBurger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero" id="hero">
+      <div class="hero__bg">
+        <div class="hero__grid"></div>
+        <div class="hero__glow hero__glow--1"></div>
+        <div class="hero__glow hero__glow--2"></div>
+      </div>
+      <div class="container hero__content">
+        <div class="hero__layout">
+          <div>
+            <div class="hero__photo-wrap">
+              <img src="../photo.jpg" alt="Antoine Bonte" class="hero__photo" />
+              <span class="hero__photo-ring"></span>
+            </div>
+            <div class="hero__badge">
+              <span class="badge__dot"></span>
+              Available for new missions
+            </div>
+            <h1 class="hero__title">Antoine Bonte</h1>
+            <div class="hero__role hero__role--suffix">
+              <span class="hero__role-typed" id="typedText" data-phrases="Java / Spring|Full-Cycle Backend|Microservices|GCP Cloud|E-Commerce"></span>
+              <span class="hero__cursor">|</span>
+              <span class="hero__role-static">Engineer</span>
+            </div>
+            <p class="hero__subtitle">
+              9+ years of Java / Spring · Full-cycle backend: Dev, BA, QA &amp; production support · High-traffic international e-commerce
+              <br /><strong>Kiabi · Clever-Age · Accenture</strong>
+            </p>
+            <div class="hero__impact-strip">
+              <div class="impact-chip">
+                <span class="impact-chip__num">€3.7M</span>
+                <span class="impact-chip__label">revenue / year</span>
+              </div>
+              <div class="impact-chip">
+                <span class="impact-chip__num">8</span>
+                <span class="impact-chip__label">countries</span>
+              </div>
+              <div class="impact-chip">
+                <span class="impact-chip__num">2M+</span>
+                <span class="impact-chip__label">customers impacted</span>
+              </div>
+              <div class="impact-chip">
+                <span class="impact-chip__num">100+</span>
+                <span class="impact-chip__label">production deployments</span>
+              </div>
+            </div>
+            <div class="hero__actions">
+              <a href="#experience" class="btn btn--primary btn--lg">View my experience</a>
+              <a href="#contact"    class="btn btn--ghost   btn--lg">Contact me</a>
+              <button type="button" class="btn btn--ghost btn--lg btn--print" id="printCv">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z"/></svg>
+                PDF CV
+              </button>
+            </div>
+            <div class="hero__meta">
+              <span><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg> Lille, France</span>
+              <span>French (native) · English (C1)</span>
+              <a href="https://www.linkedin.com/in/antoine-bonte" target="_blank" rel="noopener" class="hero__social">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+                LinkedIn
+              </a>
+              <a href="https://github.com/BonteAntoine" target="_blank" rel="noopener" class="hero__social">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+                GitHub
+              </a>
+            </div>
+          </div>
+
+          <div class="code-card" aria-hidden="true">
+            <div class="code-card__bar"><i></i><i></i><i></i><span class="code-card__file">antoine-bonte.json</span></div>
+<pre><span class="c-pun">{</span>
+  <span class="c-key">"role"</span><span class="c-pun">:</span> <span class="c-str">"Full-cycle Java / Spring engineer"</span><span class="c-pun">,</span>
+  <span class="c-key">"experience"</span><span class="c-pun">:</span> <span class="c-str">"9+ years"</span><span class="c-pun">,</span>
+  <span class="c-key">"stack"</span><span class="c-pun">: [</span><span class="c-str">"Java 21"</span><span class="c-pun">,</span> <span class="c-str">"Spring Boot 3"</span><span class="c-pun">,</span> <span class="c-str">"GraphQL"</span><span class="c-pun">,</span>
+            <span class="c-str">"GCP"</span><span class="c-pun">,</span> <span class="c-str">"Kubernetes"</span><span class="c-pun">,</span> <span class="c-str">"ArgoCD"</span><span class="c-pun">],</span>
+  <span class="c-key">"domains"</span><span class="c-pun">: [</span><span class="c-str">"loyalty"</span><span class="c-pun">,</span> <span class="c-str">"payments"</span><span class="c-pun">,</span> <span class="c-str">"orders"</span><span class="c-pun">,</span>
+              <span class="c-str">"identity / MFA"</span><span class="c-pun">,</span> <span class="c-str">"GDPR"</span><span class="c-pun">],</span>
+  <span class="c-key">"countries"</span><span class="c-pun">:</span> <span class="c-num">8</span><span class="c-pun">,</span>
+  <span class="c-key">"revenueImpact"</span><span class="c-pun">:</span> <span class="c-str">"+€3.7M / year"</span><span class="c-pun">,</span>
+  <span class="c-key">"prodDeployments"</span><span class="c-pun">:</span> <span class="c-str">"100+, no regressions"</span><span class="c-pun">,</span>
+  <span class="c-key">"commits"</span><span class="c-pun">:</span> <span class="c-str">"3,600+ across 32 repos"</span><span class="c-pun">,</span>
+  <span class="c-key">"ai"</span><span class="c-pun">: [</span><span class="c-str">"Claude Code"</span><span class="c-pun">,</span> <span class="c-str">"Gemini"</span><span class="c-pun">,</span> <span class="c-str">"MCP"</span><span class="c-pun">],</span>
+  <span class="c-key">"available"</span><span class="c-pun">:</span> <span class="c-num">true</span>
+<span class="c-pun">}</span></pre>
+          </div>
+        </div>
+      </div>
+      <a href="#about" class="hero__scroll" aria-label="Scroll down">
+        <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 10l5 5 5-5"/></svg>
+      </a>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__tag">About</span>
+          <h2 class="section__title">The value I bring</h2>
+        </div>
+        <div class="about__grid">
+          <div class="about__text reveal">
+            <p class="about__lead">
+              A <strong>Java / Spring</strong> engineer with 9+ years of experience, I design, deliver and maintain high-traffic microservices for international e-commerce: loyalty, payments, orders and customer identity.
+            </p>
+            <p>
+              My profile is <strong>full-cycle</strong>: I analyse and refine requirements (BA), develop and test, run acceptance testing with QA, drive production releases and handle production support. I'm the technical go-to person the team turns to when a topic is stuck, a merge request needs reviewing or a flow needs explaining.
+            </p>
+            <p>
+              For more than 3 years at <strong>Kiabi</strong>, I have carried the backend of the <strong>loyalty programme</strong> from launch to multi-country rollout, and contributed to the payment orchestrator <strong>(+€3.7M revenue/year)</strong>, the <strong>Switzerland</strong> launch, <strong>MFA</strong> for 2M+ customers and <strong>GDPR/CNIL</strong> compliance for consents and logs.
+            </p>
+            <p>
+              Known for my efficiency and analytical skills, I often deliver well under estimates and I'm especially strong in production support, where fast diagnosis makes the difference. As the longest-serving member of the squad, I carry the project's history and context. I use AI every day to move faster without compromising on quality.
+            </p>
+          </div>
+          <div class="about__cards reveal">
+            <div class="stat-card">
+              <div class="stat-card__number">9+</div>
+              <div class="stat-card__label">Years of Java experience</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-card__number">3+</div>
+              <div class="stat-card__label">Years on the Kiabi mission</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-card__number">€3.7M</div>
+              <div class="stat-card__label">Revenue generated / year</div>
+            </div>
+            <div class="stat-card stat-card--accent">
+              <div class="stat-card__number">3,600+</div>
+              <div class="stat-card__label">Commits · 32 Kiabi repos</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section section--alt" id="skills">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__tag">Tech stack</span>
+          <h2 class="section__title">Skills</h2>
+          <p class="section__desc">Solid Java/Spring foundations, microservices architecture, GCP, DevOps tooling and a genuine quality culture.</p>
+        </div>
+
+        <div class="skills__grid">
+
+          <div class="skill-category reveal">
+            <div class="skill-category__icon">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><path d="M9.4 16.6L4.8 12l4.6-4.6L8 6l-6 6 6 6 1.4-1.4zm5.2 0l4.6-4.6-4.6-4.6L16 6l6 6-6 6-1.4-1.4z"/></svg>
+            </div>
+            <h3 class="skill-category__title">Java / Spring <span class="tag tag--primary">Core</span></h3>
+            <div class="skill-tags">
+              <span class="skill-tag skill-tag--primary">Java 8 → 21</span>
+              <span class="skill-tag skill-tag--primary">Spring Boot 3</span>
+              <span class="skill-tag skill-tag--primary">Spring MVC / Data / Security</span>
+              <span class="skill-tag skill-tag--primary">Spring Cloud OpenFeign</span>
+              <span class="skill-tag">MapStruct</span>
+              <span class="skill-tag">Liquibase</span>
+              <span class="skill-tag">Maven</span>
+              <span class="skill-tag">OpenRewrite</span>
+              <span class="skill-tag">Jib</span>
+            </div>
+          </div>
+
+          <div class="skill-category reveal">
+            <div class="skill-category__icon skill-category__icon--purple">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><path d="M17 16l-4-4V8.82C14.16 8.4 15 7.3 15 6c0-1.66-1.34-3-3-3S9 4.34 9 6c0 1.3.84 2.4 2 2.82V12l-4 4H3v5h5v-3.05l4-4.2 4 4.2V21h5v-5h-4z"/></svg>
+            </div>
+            <h3 class="skill-category__title">Architecture &amp; integration</h3>
+            <div class="skill-tags">
+              <span class="skill-tag skill-tag--primary">Microservices</span>
+              <span class="skill-tag skill-tag--primary">GraphQL (BFF)</span>
+              <span class="skill-tag">REST / HAL</span>
+              <span class="skill-tag">Pub/Sub · event-driven</span>
+              <span class="skill-tag">Resilience4j · circuit breaker</span>
+              <span class="skill-tag">Redis</span>
+              <span class="skill-tag">OAuth2 / OIDC / JWT</span>
+              <span class="skill-tag">PingFederate</span>
+              <span class="skill-tag">Webhooks</span>
+              <span class="skill-tag">Feature flags</span>
+            </div>
+          </div>
+
+          <div class="skill-category reveal">
+            <div class="skill-category__icon skill-category__icon--green">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><path d="M19.35 10.04A7.49 7.49 0 0 0 12 4C9.11 4 6.6 5.64 5.35 8.04A5.994 5.994 0 0 0 0 14c0 3.31 2.69 6 6 6h13c2.76 0 5-2.24 5-5 0-2.64-2.05-4.78-4.65-4.96z"/></svg>
+            </div>
+            <h3 class="skill-category__title">Cloud &amp; DevOps</h3>
+            <div class="skill-tags">
+              <span class="skill-tag skill-tag--primary">GCP</span>
+              <span class="skill-tag skill-tag--primary">Kubernetes</span>
+              <span class="skill-tag skill-tag--primary">ArgoCD (GitOps)</span>
+              <span class="skill-tag skill-tag--primary">GitLab CI/CD</span>
+              <span class="skill-tag">Cloud Run / Functions</span>
+              <span class="skill-tag">Cloud SQL · Storage · Secret Manager</span>
+              <span class="skill-tag">Kustomize · Helm</span>
+              <span class="skill-tag">Terraform (IaC)</span>
+              <span class="skill-tag">Sealed Secrets</span>
+              <span class="skill-tag">Docker</span>
+              <span class="skill-tag">k9s / kubectl</span>
+              <span class="skill-tag">Ephemeral environments</span>
+            </div>
+          </div>
+
+          <div class="skill-category reveal">
+            <div class="skill-category__icon skill-category__icon--purple">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+            </div>
+            <h3 class="skill-category__title">Quality &amp; testing</h3>
+            <div class="skill-tags">
+              <span class="skill-tag skill-tag--primary">JUnit 5</span>
+              <span class="skill-tag skill-tag--primary">Mockito / AssertJ</span>
+              <span class="skill-tag">Testcontainers</span>
+              <span class="skill-tag">WireMock</span>
+              <span class="skill-tag">TDD</span>
+              <span class="skill-tag">Gatling (load testing)</span>
+              <span class="skill-tag">Cypress</span>
+              <span class="skill-tag">SonarQube</span>
+              <span class="skill-tag">Postman / Bruno</span>
+            </div>
+          </div>
+
+          <div class="skill-category reveal">
+            <div class="skill-category__icon">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><path d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg>
+            </div>
+            <h3 class="skill-category__title">Observability &amp; operations</h3>
+            <div class="skill-tags">
+              <span class="skill-tag skill-tag--primary">Datadog (APM, Logs, RUM)</span>
+              <span class="skill-tag">Dashboards &amp; SLOs</span>
+              <span class="skill-tag">Spring Boot Actuator / Admin</span>
+              <span class="skill-tag">Kibana</span>
+              <span class="skill-tag">PostgreSQL / SQL</span>
+              <span class="skill-tag">DBeaver</span>
+              <span class="skill-tag">Log security &amp; GDPR</span>
+              <span class="skill-tag">Release management</span>
+            </div>
+          </div>
+
+          <div class="skill-category reveal">
+            <div class="skill-category__icon skill-category__icon--orange">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><path d="M7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zM1 2v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96C5 16.1 6.1 17 7 17h12v-2H7.42c-.14 0-.25-.11-.25-.25l.03-.12.9-1.63H19c.75 0 1.41-.41 1.75-1.03l3.58-6.49A1 1 0 0 0 23.45 4H5.21l-.94-2H1zm16 16c-1.1 0-1.99.9-1.99 2s.89 2 1.99 2 2-.9 2-2-.9-2-2-2z"/></svg>
+            </div>
+            <h3 class="skill-category__title">E-commerce, CRM &amp; identity</h3>
+            <div class="skill-tags">
+              <span class="skill-tag skill-tag--orange">Reach5 (CIAM, MFA, passwordless)</span>
+              <span class="skill-tag skill-tag--orange">SAP Commerce / Hybris</span>
+              <span class="skill-tag">Payments: Worldline, Pürse, Adyen</span>
+              <span class="skill-tag">Salesforce Marketing Cloud · Selligent</span>
+              <span class="skill-tag">Carriers (PostNL, SDA, CTT…)</span>
+              <span class="skill-tag">Totem CMS · SmartEdit</span>
+              <span class="skill-tag">Phrase (i18n)</span>
+              <span class="skill-tag">Forter · Prediggo</span>
+              <span class="skill-tag">Front-end: React, Next.js, TypeScript</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__tag">Career</span>
+          <h2 class="section__title">Professional experience</h2>
+        </div>
+
+        <div class="timeline">
+
+          <!-- ══ KIABI ══ -->
+          <div class="timeline__item reveal">
+            <div class="timeline__marker timeline__marker--current">
+              <span class="marker__dot"></span>
+              <span class="marker__line"></span>
+            </div>
+            <div class="timeline__card exp-card">
+
+              <div class="exp-card__header">
+                <div class="exp-card__company-info">
+                  <div class="exp-card__logo exp-card__logo--kiabi">K</div>
+                  <div>
+                    <h3 class="exp-card__role">Full-Cycle Backend Engineer · Java / Spring</h3>
+                    <div class="exp-card__company">Kiabi — Freelance · Customer Account squad</div>
+                  </div>
+                </div>
+                <div class="exp-card__meta">
+                  <span class="exp-card__date">Aug 2023 — present · 3 yrs 4 mos · Lille</span>
+                </div>
+              </div>
+
+              <div class="exp-card__clients">
+                <span class="client-chip client-chip--kiabi">🛒 Kiabi</span>
+                <span class="client-chip client-chip--geo">🇫🇷 FR</span>
+                <span class="client-chip client-chip--geo">🇪🇸 ES</span>
+                <span class="client-chip client-chip--geo">🇵🇹 PT</span>
+                <span class="client-chip client-chip--geo">🇮🇹 IT</span>
+                <span class="client-chip client-chip--geo">🇧🇪 BE</span>
+                <span class="client-chip client-chip--geo">🇨🇭 CH</span>
+                <span class="client-chip client-chip--geo">🇳🇱 NL</span>
+                <span class="client-chip client-chip--badge">8 countries</span>
+              </div>
+
+              <div class="exp-card__body">
+
+                <div class="role-box">
+                  <div class="role-box__title print-hide">Full-cycle profile — beyond development</div>
+                  <div class="role-pills print-hide">
+                    <span class="role-pill role-pill--dev">⚙️ Backend dev</span>
+                    <span class="role-pill role-pill--ba">📋 Functional analysis (BA)</span>
+                    <span class="role-pill role-pill--qa">🧪 QA / Acceptance testing</span>
+                    <span class="role-pill role-pill--devops">🚀 Releases / Production support</span>
+                    <span class="role-pill role-pill--mentor">👥 Technical go-to person</span>
+                  </div>
+                  <div class="role-box__title role-box__title--second">Go-to engineer for 6 critical components</div>
+                  <div class="role-pills">
+                    <span class="role-pill">b-account · GraphQL BFF</span>
+                    <span class="role-pill">e-customer · customers</span>
+                    <span class="role-pill">e-loyalty · loyalty</span>
+                    <span class="role-pill">Reach5 · identity</span>
+                    <span class="role-pill">e-messaging · notifications</span>
+                    <span class="role-pill">e-order · orders</span>
+                  </div>
+                </div>
+
+                <p>Long-term mission in the squad that owns Kiabi's <strong>customer account</strong>: identity and authentication, loyalty, orders and returns, notifications, consents. Java/Spring microservices architecture on <strong>GCP / Kubernetes</strong>, deployed across 8 countries, with strong performance, security and compliance constraints. In 3 years: <strong>3,600+ commits across 32 repositories</strong> and nearly 200 tickets delivered in code, not counting analysis, acceptance testing and production support work.</p>
+
+                <div class="kpi-grid">
+                  <div class="kpi-card">
+                    <div class="kpi-card__value">€3.7M</div>
+                    <div class="kpi-card__label">revenue / year — payment orchestrator</div>
+                  </div>
+                  <div class="kpi-card">
+                    <div class="kpi-card__value">89→92%</div>
+                    <div class="kpi-card__label">payment acceptance rate</div>
+                  </div>
+                  <div class="kpi-card">
+                    <div class="kpi-card__value">78→84%</div>
+                    <div class="kpi-card__label">verified emails after MFA · 2M+ customers</div>
+                  </div>
+                  <div class="kpi-card">
+                    <div class="kpi-card__value">~€120k</div>
+                    <div class="kpi-card__label">added value / month (FR) — customers turned members</div>
+                  </div>
+                  <div class="kpi-card">
+                    <div class="kpi-card__value">100+</div>
+                    <div class="kpi-card__label">production deployments led, with no regressions</div>
+                  </div>
+                  <div class="kpi-card">
+                    <div class="kpi-card__value">150+</div>
+                    <div class="kpi-card__label">ephemeral environments created for acceptance testing</div>
+                  </div>
+                  <div class="kpi-card">
+                    <div class="kpi-card__value">19.5 days</div>
+                    <div class="kpi-card__label">saved for the team in 2025 (9 tickets measured)</div>
+                  </div>
+                  <div class="kpi-card">
+                    <div class="kpi-card__value">3.5 h</div>
+                    <div class="kpi-card__label">delivered vs 5 days estimated (loyalty rules)</div>
+                  </div>
+                </div>
+
+                <h4 class="projects-title print-hide">3 years on the mission at a glance</h4>
+                <div class="exp-phases">
+                  <div class="exp-phase">
+                    <div class="exp-phase__date">2023 — 2024</div>
+                    <div class="exp-phase__title">Launch of the new loyalty programme</div>
+                    <p>Initiated the programme's backend: integration of the customer and loyalty middle-office APIs, shared OAuth2 authentication library, per-country sign-up journeys. Launched in August 2024.</p>
+                  </div>
+                  <div class="exp-phase">
+                    <div class="exp-phase__date">2024</div>
+                    <div class="exp-phase__title">Family loyalty, orders, production support</div>
+                    <p>Family services (points, members, history), digital receipts, marketplace seller reviews, Java 21 migration. Recognised as the team's go-to person for production support.</p>
+                  </div>
+                  <div class="exp-phase">
+                    <div class="exp-phase__date">2025</div>
+                    <div class="exp-phase__title">International, payments &amp; order tracking</div>
+                    <p>Multi-country loyalty rollout, online returns, “My orders” rebuilt on the new omnichannel API (Orkestra), Pürse wallet, transactional emails, MFA launch (October), Switzerland launch.</p>
+                  </div>
+                  <div class="exp-phase">
+                    <div class="exp-phase__date">2026</div>
+                    <div class="exp-phase__title">GDPR, security &amp; cross-team projects</div>
+                    <p>GDPR/CNIL consents and email tracking (Pixel) owned end to end, push notifications on Cloud Functions, Loyalties API v2 migration, obfuscation of personal data in logs, leading production releases.</p>
+                  </div>
+                </div>
+
+                <h4 class="projects-title">Key projects</h4>
+
+                <div class="project-cards">
+
+                  <div class="project-card project-card--highlight">
+                    <div class="project-card__header">
+                      <span class="project-card__icon">❤️</span>
+                      <div>
+                        <div class="project-card__name">Kiaber / En Famille Plus loyalty programme — from launch to multi-country</div>
+                        <div class="project-card__impact">All backend aspects · ~€120k/month added value (FR) · Praised up to CEO level</div>
+                      </div>
+                    </div>
+                    <p>Complete overhaul of Kiabi's loyalty programme, most of whose backend I delivered. Architecture: <strong>Front → GraphQL BFF (b-account) → e-loyalty / e-customer APIs → loyalty middle-office</strong>.</p>
+                    <ul class="project-card__list">
+                      <li><strong>OpenFeign</strong> clients to the middle-office and, with DevOps, a shared <strong>OAuth2 authentication library (PingFederate)</strong>, secrets in <strong>Sealed Secrets</strong></li>
+                      <li>Instant enrolment at account creation via <strong>Reach5 pre-hooks</strong>, custom fields, account imports / exports, per-country feature flags</li>
+                      <li>Family services: points transfers, member management, balance history, Livret Bébé (baby programme), discounts in the checkout funnel</li>
+                      <li>Internationalisation (FR, BE, ES, IT, PT) using <strong>TDD</strong>: display rules per country and per instance, redirection to the right site</li>
+                      <li>Dynamic content from the Totem CMS (onboarding, tiers, T&amp;Cs, rewards, contact) and the paid En Famille Plus programme (eligibility, cumulative savings, departments)</li>
+                      <li>Kept stable through the partner API's evolutions (v10 → v13), then migrated to the Loyalties API v2 (PING) with a gradual feature-flag rollout</li>
+                    </ul>
+                    <p style="margin-top:8px">Subscriptions within minutes of activation. A customer who becomes a member spends on average <strong>€50 more per year</strong>.</p>
+                  </div>
+
+                  <div class="project-card project-card--highlight">
+                    <div class="project-card__header">
+                      <span class="project-card__icon">💳</span>
+                      <div>
+                        <div class="project-card__name">Orkestra / Pürse — Payment orchestration &amp; order tracking</div>
+                        <div class="project-card__impact">+€3.7M revenue/year · 89% → 92% acceptance · 6 e-commerce sites</div>
+                      </div>
+                    </div>
+                    <p>Backend contribution to rolling out the payment orchestrator across all Kiabi sites: end of the dependency on Payline, switch to Worldline, and time to integrate a new payment method cut from over 6 months to under 2 months.</p>
+                    <ul class="project-card__list">
+                      <li>“My orders” rebuilt on the new <strong>omnichannel API</strong>: tracking timeline (1P and 3P marketplace), cancellations, parcels, returns</li>
+                      <li>Delivery notes, pre-returns and self-service returns, return eligibility based on order status</li>
+                      <li><strong>Push notifications</strong> on order events (return, refund, ready for pickup): Cloud Functions + Pub/Sub, infrastructure in Terraform</li>
+                      <li>Development of the <strong>Pürse</strong> wallet in the payment service, per-country feature flags</li>
+                      <li>Refactoring of a 1,000+ line service into specialised services, with comprehensive JUnit 5 / Mockito / AssertJ tests</li>
+                    </ul>
+                  </div>
+
+                  <div class="project-card project-card--highlight">
+                    <div class="project-card__header">
+                      <span class="project-card__icon">📡</span>
+                      <div>
+                        <div class="project-card__name">GDPR / CNIL — Consents &amp; email tracking (Pixel)</div>
+                        <div class="project-card__impact">Owned end to end · 6+ services · Cross-team acceptance testing · All countries</div>
+                      </div>
+                    </div>
+                    <p>Brought consents into compliance (profiling, media partners, email open tracking, newsletter) across all web and mobile journeys, synchronised with Reach5, the customer master data and the marketing CRM. A role well beyond development, <strong>praised by the team and management</strong>.</p>
+                    <ul class="project-card__list">
+                      <li>Development on e-customer, b-account, e-partner, the account &amp; catalogue front-ends (Next.js), Kustomize configuration, Reach5 webhooks</li>
+                      <li>Consent export to the CRM (Salesforce Marketing Cloud / Selligent) through the GCS export flow, backfill for existing customers</li>
+                      <li>Wrote the user stories and technical analyses, presented them in refinement, coordinated CRM, Data, Business, Legal, Checkout and App teams</li>
+                      <li>Translations for all countries (Phrase), data migration plan, controlled revert and re-integration to stay on schedule</li>
+                    </ul>
+                  </div>
+
+                  <div class="project-card">
+                    <div class="project-card__header">
+                      <span class="project-card__icon">🔐</span>
+                      <div>
+                        <div class="project-card__name">Customer identity — MFA, passwordless &amp; security</div>
+                        <div class="project-card__impact">Launched 1 Oct 2025 · 78% → 84% verified emails · 2M+ customers · Commended by Cybersecurity</div>
+                      </div>
+                    </div>
+                    <ul class="project-card__list">
+                      <li>Protection against <strong>credential stuffing</strong>, ahead of the CNIL requirement (MFA mandatory above 2M customers): email verification at sign-in, with conversion and Customer Effort Score tracking</li>
+                      <li>Rollout to Belgian customers, trusted device on web and in the mobile app, automated <strong>Cypress</strong> tests for the OTP code</li>
+                      <li>Passwordless login (Reach5), per-country and per-environment callbacks, user-event webhook</li>
+                      <li><strong>Clickjacking</strong> fix (Spring interceptor), resilience with circuit breaker and degraded mode</li>
+                    </ul>
+                  </div>
+
+                  <div class="project-card">
+                    <div class="project-card__header">
+                      <span class="project-card__icon">🛡️</span>
+                      <div>
+                        <div class="project-card__name">Personal data protection in observability</div>
+                        <div class="project-card__impact">11 services audited · Obfuscation in production · Datadog Logs &amp; RUM</div>
+                      </div>
+                    </div>
+                    <ul class="project-card__list">
+                      <li><strong>5 GCP Cloud Functions</strong> handling order events: payload masking via log patterns in <strong>Terraform</strong>, deployed to production</li>
+                      <li>Audit and fix of the logs of 6 microservices, Datadog RUM analysis of sensitive data in URLs</li>
+                    </ul>
+                  </div>
+
+                  <div class="project-card">
+                    <div class="project-card__header">
+                      <span class="project-card__icon">✉️</span>
+                      <div>
+                        <div class="project-card__name">Transactional emails — e-messaging &amp; Totem CMS</div>
+                        <div class="project-card__impact">Multi-country · Order, delivery, Click &amp; Collect, refund · Java 21</div>
+                      </div>
+                    </div>
+                    <ul class="project-card__list">
+                      <li><strong>e-messaging</strong> service: data contexts injected into emails (order, payment, delivery, store), templates and modules managed in <strong>Totem</strong>, <strong>Liquibase / SQL</strong> scripts and database work via DBeaver</li>
+                      <li>E-reservation and Click &amp; Collect tracking emails (8 templates per country), order confirmation (NL address), Italian refund voucher, store name, Swiss links</li>
+                      <li><strong>Java 21</strong> migration of the service, move to the <strong>Store API V3</strong> with fewer V1 calls, Pub/Sub dead-letter queue replay</li>
+                    </ul>
+                  </div>
+
+                  <div class="project-card">
+                    <div class="project-card__header">
+                      <span class="project-card__icon">🌍</span>
+                      <div>
+                        <div class="project-card__name">Kiabi Switzerland &amp; international</div>
+                        <div class="project-card__impact">4 languages · CHF · 1st country 100% on Worldline · 3 five-day tasks done in 1–2 days</div>
+                      </div>
+                    </div>
+                    <ul class="project-card__list">
+                      <li>Omnichannel launch of Switzerland (FR/IT/DE/EN), multilingual transactional emails</li>
+                      <li>Generic language propagation layer (<strong>Accept-Language</strong>) across all inbound and outbound resources: 3 tasks estimated at 5 days delivered in 1 to 2 days</li>
+                      <li>Multi-country online returns: carrier integrations (PostNL, XBS, SDA, CTT, Mondial Relay, Correos), return window extended from 30 to 60 days</li>
+                      <li>Portugal: CTT integration and diagnosis of failing return labels, working with Customer Service and the call centre</li>
+                    </ul>
+                  </div>
+
+                  <div class="project-card">
+                    <div class="project-card__header">
+                      <span class="project-card__icon">🚨</span>
+                      <div>
+                        <div class="project-card__name">Production support &amp; incidents</div>
+                        <div class="project-card__impact">Go-to person for production support · 10–15 tickets / week vs a target of 5 · Backlog 20 → 8 in one morning</div>
+                      </div>
+                    </div>
+                    <ul class="project-card__list">
+                      <li>Several “Running man” support rotations: L2/L3 support, priority triage, documented handovers</li>
+                      <li>Date-format mismatch at a partner that had tripped the circuit breaker: fix reproduced with <strong>WireMock</strong>, Checkout unblocked</li>
+                      <li>Faulty CRM data flow: immediate mitigation in production, then a lasting fix</li>
+                      <li>Service blocked for over 2 months by a Liquibase lock, 100,000+ accounts out of sync between two master data systems, incomplete orders (mapper keeping only one shipment)</li>
+                    </ul>
+                  </div>
+
+                  <div class="project-card">
+                    <div class="project-card__header">
+                      <span class="project-card__icon">🧰</span>
+                      <div>
+                        <div class="project-card__name">Technical foundation, quality &amp; performance</div>
+                        <div class="project-card__impact">Java 17 → 21 · Spring Boot 3.3 · Load testing · Reduced tech debt</div>
+                      </div>
+                    </div>
+                    <ul class="project-card__list">
+                      <li>Java 17 → 21 upgrades with <strong>OpenRewrite</strong>, Spring Boot 3.2 → 3.3, CVE remediation via Datadog Security</li>
+                      <li><strong>Gatling</strong> load tests (up to 2,000 users) run from GitLab CI</li>
+                      <li><strong>Redis</strong> cache on the BFF, Datadog SLOs, inventory and removal of obsolete feature flags across 8 repositories, Sonar vulnerability remediation</li>
+                      <li><strong>150+ ephemeral environments</strong> per branch for acceptance testing, <strong>Testcontainers</strong> integration tests presented to the team</li>
+                    </ul>
+                  </div>
+
+                </div>
+
+                <div class="quote-strip">
+                  <div class="quote">“The go-to person for production support and a pillar of the team”<span>Team retrospective, 2024</span></div>
+                  <div class="quote">“An incredible run of production support”<span>Production Support Manager, 2026</span></div>
+                  <div class="quote">“A great first step, well done to the Account team”<span>Head of Cybersecurity, MFA launch, 2025</span></div>
+                  <div class="quote">“A very high-performing profile; the AI contribution is much appreciated”<span>Mission review, 2026</span></div>
+                </div>
+
+                <h4 class="projects-title">Cross-functional skills</h4>
+                <ul class="exp-card__achievements">
+                  <li>Functional analysis: rewording user stories, writing specs and technical analyses, preparing refinements, estimates and PI planning</li>
+                  <li>In-depth analyses documented in tickets (root cause, impacts, proposed fixes), post-mortems shared with the team</li>
+                  <li>QA: pair testing, test datasets, acceptance testing on ephemeral and UAT environments, cross-team acceptance testing</li>
+                  <li>Production releases: build contents, change log, GitOps with Kustomize / ArgoCD, controlled hotfixes, reverts and feature flags</li>
+                  <li>Daily code reviews (up to 100+ files), security and GDPR vigilance, mentoring and onboarding of new developers</li>
+                  <li>Technical talks (Sealed Secrets, Kustomize, Testcontainers, GDPR) and member of the Web Lead Dev circle</li>
+                  <li>Confluence documentation, post-mortems, working in English with external partners (carriers, vendors)</li>
+                </ul>
+
+                <div class="exp-card__tags">
+                  <span class="exp-tag exp-tag--primary">Java 17 / 21</span>
+                  <span class="exp-tag exp-tag--primary">Spring Boot 3</span>
+                  <span class="exp-tag exp-tag--primary">GraphQL</span>
+                  <span class="exp-tag exp-tag--primary">GCP</span>
+                  <span class="exp-tag exp-tag--primary">Kubernetes</span>
+                  <span class="exp-tag exp-tag--primary">ArgoCD</span>
+                  <span class="exp-tag exp-tag--primary">GitLab CI/CD</span>
+                  <span class="exp-tag">OpenFeign</span>
+                  <span class="exp-tag">Reach5</span>
+                  <span class="exp-tag">Pub/Sub</span>
+                  <span class="exp-tag">Terraform</span>
+                  <span class="exp-tag">Redis</span>
+                  <span class="exp-tag">Liquibase</span>
+                  <span class="exp-tag">Datadog</span>
+                  <span class="exp-tag">WireMock</span>
+                  <span class="exp-tag">Testcontainers</span>
+                  <span class="exp-tag">Gatling</span>
+                  <span class="exp-tag">React / Next.js</span>
+                </div>
+
+              </div>
+            </div>
+          </div>
+
+          <!-- ══ CLEVER-AGE ══ -->
+          <div class="timeline__item reveal">
+            <div class="timeline__marker">
+              <span class="marker__dot"></span>
+              <span class="marker__line"></span>
+            </div>
+            <div class="timeline__card exp-card">
+
+              <div class="exp-card__header">
+                <div class="exp-card__company-info">
+                  <div class="exp-card__logo exp-card__logo--clever">C</div>
+                  <div>
+                    <h3 class="exp-card__role">SAP Commerce Cloud / Java Consultant</h3>
+                    <div class="exp-card__company">Clever-Age — Lille</div>
+                  </div>
+                </div>
+                <div class="exp-card__meta">
+                  <span class="exp-card__date">Jun 2021 — Feb 2023 · 1 yr 9 mos</span>
+                </div>
+              </div>
+
+              <!-- Client logos -->
+              <div class="exp-card__clients">
+                <span class="client-chip" style="background:rgba(74,103,65,0.15);color:#4A6741;border-color:rgba(74,103,65,0.3)">👗 Jacadi</span>
+                <span class="client-chip" style="background:rgba(196,57,43,0.12);color:#C0392B;border-color:rgba(196,57,43,0.3)">🍕 DelArte</span>
+              </div>
+
+              <div class="exp-card__body">
+                <p>In charge of enhancements and maintenance for the <strong>Jacadi</strong> and <strong>DelArte</strong> e-commerce sites within a 6-person Agile team.</p>
+                <ul class="exp-card__achievements">
+                  <li>Integration of <strong>Forter</strong> (fraud prevention), with daily communication in English with the vendor</li>
+                  <li>Back-in-stock alert feature — a direct UX improvement</li>
+                  <li>Free checkout flow for influencers</li>
+                  <li>Microservices architecture with <strong>Spartacus</strong> for DelArte</li>
+                  <li>Design and integration of the header / footer via WCMS (slots) in SmartEdit</li>
+                  <li>Loyalty pages built and integrated in SmartEdit for DelArte</li>
+                  <li>Technical and functional documentation, daily resolution of production incidents</li>
+                </ul>
+                <div class="exp-card__tags">
+                  <span class="exp-tag exp-tag--primary">Java 8</span>
+                  <span class="exp-tag exp-tag--primary">Spring Framework</span>
+                  <span class="exp-tag exp-tag--orange">SAP CC 20.11</span>
+                  <span class="exp-tag">Spartacus</span>
+                  <span class="exp-tag">JSP</span>
+                  <span class="exp-tag">Docker</span>
+                  <span class="exp-tag">Kibana</span>
+                  <span class="exp-tag">SQL / ImpEx</span>
+                  <span class="exp-tag">Groovy</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- ══ ACCENTURE ══ -->
+          <div class="timeline__item reveal">
+            <div class="timeline__marker">
+              <span class="marker__dot"></span>
+            </div>
+            <div class="timeline__card exp-card">
+
+              <div class="exp-card__header">
+                <div class="exp-card__company-info">
+                  <div class="exp-card__logo exp-card__logo--accenture">A</div>
+                  <div>
+                    <h3 class="exp-card__role">Java / Hybris Software Engineer</h3>
+                    <div class="exp-card__company">Accenture — Villeneuve-d'Ascq</div>
+                  </div>
+                </div>
+                <div class="exp-card__meta">
+                  <span class="exp-card__date">Apr 2017 — Jun 2021 · 4 yrs 3 mos</span>
+                </div>
+              </div>
+
+              <!-- Client logos -->
+              <div class="exp-card__clients">
+                <span class="client-chip" style="background:rgba(249,115,22,0.12);color:#EA5C00;border-color:rgba(249,115,22,0.3)">👕 Tape à l'œil</span>
+                <span class="client-chip" style="background:rgba(181,160,90,0.12);color:#9A7D2A;border-color:rgba(181,160,90,0.3)">👙 Eres</span>
+                <span class="client-chip" style="background:rgba(60,60,60,0.15);color:#aaa;border-color:rgba(180,180,180,0.25)">🎩 Maison Michel</span>
+                <span class="client-chip" style="background:rgba(218,165,32,0.12);color:#B8860B;border-color:rgba(218,165,32,0.3)">🥐 Brioche Dorée</span>
+                <span class="client-chip" style="background:rgba(196,57,43,0.12);color:#C0392B;border-color:rgba(196,57,43,0.3)">🍕 DelArte</span>
+              </div>
+
+              <div class="exp-card__body">
+                <p>Go-to developer on the <strong>Tape à l'œil</strong> website for 4 years, also supporting Eres, Maison Michel, Brioche Dorée &amp; DelArte (Groupe Le Duff).</p>
+                <ul class="exp-card__achievements">
+                  <li>Complete redesign of the Tape à l'œil e-commerce site</li>
+                  <li>4 successful Hybris upgrades: <strong>4.3 → 6.4 → 18.11 → 20.11</strong></li>
+                  <li>Integration of <strong>Prediggo</strong> for merchandising optimisation</li>
+                  <li>Redesign of the order management system (OMS)</li>
+                  <li>PayPal / <strong>Adyen</strong> integration (Eres)</li>
+                  <li>HMC, Back Office and CCv2 configuration, WCMS / SmartEdit restructuring</li>
+                  <li>Coaching new developers, approving merge requests</li>
+                  <li>End-of-sprint client demos, comprehensive documentation</li>
+                </ul>
+                <div class="exp-card__tags">
+                  <span class="exp-tag exp-tag--primary">Java 8</span>
+                  <span class="exp-tag exp-tag--primary">Spring Framework</span>
+                  <span class="exp-tag exp-tag--orange">Hybris 4.3→20.11</span>
+                  <span class="exp-tag">JSP</span>
+                  <span class="exp-tag">JUnit</span>
+                  <span class="exp-tag">Sonar</span>
+                  <span class="exp-tag">Datadog</span>
+                  <span class="exp-tag">JWT</span>
+                  <span class="exp-tag">Docker</span>
+                  <span class="exp-tag">GTM</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- AI & PROJECTS -->
+    <section class="section section--alt" id="ai">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__tag">Tech watch &amp; innovation</span>
+          <h2 class="section__title">AI &amp; open-source projects</h2>
+          <p class="section__desc">I use AI as a lever for productivity and quality, both at work and on my personal projects.</p>
+        </div>
+        <div class="ai__grid">
+          <div class="ai__text reveal">
+            <div class="ai__icon">
+              <svg viewBox="0 0 24 24" width="32" height="32" fill="currentColor"><path d="M20 2H4c-1.1 0-2 .9-2 2v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm-2 12H6v-2h12v2zm0-3H6V9h12v2zm0-3H6V6h12v2z"/></svg>
+            </div>
+            <h3>AI applied to software development</h3>
+            <p>Generative AI is part of my daily engineering work: code analysis, reviews, tests, documentation and prototyping. At Kiabi, my squad was a <strong>Gemini Enterprise pilot team</strong>.</p>
+            <p>The result: I deliver in <strong>4 to 5 days</strong> what used to take <strong>a week and a half</strong>, and I run 2 to 3 topics in parallel, without compromising on quality or security.</p>
+            <h4 style="color:var(--text);margin:16px 0 8px;font-size:0.95rem;">Tools &amp; practices</h4>
+            <ul class="ai__list">
+              <li><strong>Claude Code</strong> &amp; Claude Cowork — personal projects and products</li>
+              <li><strong>Gemini</strong> (Enterprise, Gemini CLI) — professional use, skills and MCP</li>
+              <li><strong>ChatGPT</strong> daily · exploring <strong>Antigravity</strong></li>
+              <li>MCP (Model Context Protocol), Context7, command-line Jira integration</li>
+              <li>Prompt engineering and AI workflows for developer productivity</li>
+            </ul>
+            <h4 style="color:var(--text);margin:16px 0 8px;font-size:0.95rem;">Open-source projects</h4>
+            <ul class="ai__list">
+              <li>
+                <strong>Spring AI</strong> —
+                <a href="https://github.com/BonteAntoine/spring-ai-claude-demo" target="_blank" rel="noopener" style="color:var(--blue);font-weight:500;">Java Dev Assistant</a>
+                · Spring Boot 3 REST API + Claude (Anthropic)
+              </li>
+              <li>
+                <strong>Spring Boot Production Starter</strong> —
+                <a href="https://github.com/BonteAntoine/spring-boot-production-starter" target="_blank" rel="noopener" style="color:var(--blue);font-weight:500;">Production-ready starter kit</a>
+                · JWT, PostgreSQL, Flyway, Docker, Kubernetes, CI/CD
+                <a href="https://bonte4.gumroad.com/l/nxdruj" target="_blank" rel="noopener" style="color:var(--orange);font-weight:600;margin-left:6px;">→ Gumroad</a>
+              </li>
+            </ul>
+            <h4 class="print-hide" style="color:var(--text);margin:16px 0 8px;font-size:0.95rem;">Currently exploring</h4>
+            <ul class="ai__list print-hide">
+              <li>LangChain4j, RAG (Retrieval-Augmented Generation)</li>
+              <li>AI agents, GraalVM native compilation, Spring Boot 4</li>
+            </ul>
+          </div>
+          <div class="ai__visual reveal">
+            <!-- Spring Boot Production Starter Card -->
+            <a href="https://github.com/BonteAntoine/spring-boot-production-starter" target="_blank" rel="noopener" class="yt-card" style="margin-bottom:16px;text-decoration:none;">
+              <div class="yt-card__thumb" style="background:linear-gradient(135deg,#0d2137 0%,#0f3460 50%,#1a4a7a 100%);display:flex;align-items:center;justify-content:center;gap:12px;">
+                <svg viewBox="0 0 24 24" width="48" height="48" fill="#58a6ff"><path d="M20 3H4v10c0 2.21 1.79 4 4 4h6c2.21 0 4-1.79 4-4v-3h2c1.11 0 2-.89 2-2V5c0-1.11-.89-2-2-2zm0 5h-2V5h2v3zM4 19h16v2H4z"/></svg>
+                <div style="position:relative;background:none;"><span style="font-size:1rem;font-weight:600;color:#e6edf3;">spring-boot-production-starter</span></div>
+              </div>
+              <div class="yt-card__info">
+                <div class="yt-card__channel">
+                  <div class="yt-card__avatar" style="background:linear-gradient(135deg,#58a6ff,#f78166);">SB</div>
+                  <div>
+                    <div class="yt-card__name">Production Starter Kit</div>
+                    <div class="yt-card__sub">Spring Boot 3 · Java 21 · Open Source</div>
+                  </div>
+                </div>
+                <div class="yt-card__tag">
+                  <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M9.4 16.6L4.8 12l4.6-4.6L8 6l-6 6 6 6 1.4-1.4zm5.2 0l4.6-4.6-4.6-4.6L16 6l6 6-6 6-1.4-1.4z"/></svg>
+                  JWT · Docker · Kubernetes · CI/CD
+                </div>
+              </div>
+              <div class="yt-card__stats">
+                <div class="yt-stat"><span class="yt-stat__num">JWT</span><span class="yt-stat__label">Spring Security</span></div>
+                <div class="yt-stat__sep"></div>
+                <div class="yt-stat"><span class="yt-stat__num">Flyway</span><span class="yt-stat__label">PostgreSQL</span></div>
+                <div class="yt-stat__sep"></div>
+                <div class="yt-stat"><span class="yt-stat__num">K8s</span><span class="yt-stat__label">ArgoCD ready</span></div>
+              </div>
+            </a>
+
+            <!-- Spring AI Project Card -->
+            <a href="https://github.com/BonteAntoine/spring-ai-claude-demo" target="_blank" rel="noopener" class="yt-card" style="margin-bottom:16px;text-decoration:none;">
+              <div class="yt-card__thumb" style="background:linear-gradient(135deg,#1a1a2e 0%,#16213e 50%,#0f3460 100%);display:flex;align-items:center;justify-content:center;gap:12px;">
+                <svg viewBox="0 0 24 24" width="48" height="48" fill="#6db33f"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+                <div class="yt-card__overlay" style="position:relative;background:none;"><span style="font-size:1rem;font-weight:600;">spring-ai-claude-demo</span></div>
+              </div>
+              <div class="yt-card__info">
+                <div class="yt-card__channel">
+                  <div class="yt-card__avatar" style="background:linear-gradient(135deg,#6db33f,#34a853);">AI</div>
+                  <div>
+                    <div class="yt-card__name">Java Dev Assistant</div>
+                    <div class="yt-card__sub">Spring AI · Anthropic Claude</div>
+                  </div>
+                </div>
+                <div class="yt-card__tag">
+                  <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M9.4 16.6L4.8 12l4.6-4.6L8 6l-6 6 6 6 1.4-1.4zm5.2 0l4.6-4.6-4.6-4.6L16 6l6 6-6 6-1.4-1.4z"/></svg>
+                  REST API · GitHub Actions CI
+                </div>
+              </div>
+              <div class="yt-card__stats">
+                <div class="yt-stat"><span class="yt-stat__num">Java 21</span><span class="yt-stat__label">Spring Boot 3</span></div>
+                <div class="yt-stat__sep"></div>
+                <div class="yt-stat"><span class="yt-stat__num">Spring AI</span><span class="yt-stat__label">1.0.0</span></div>
+                <div class="yt-stat__sep"></div>
+                <div class="yt-stat"><span class="yt-stat__num">Claude</span><span class="yt-stat__label">Haiku 4.5</span></div>
+              </div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section class="section" id="education">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__tag">Education &amp; Languages</span>
+          <h2 class="section__title">Degrees &amp; Languages</h2>
+        </div>
+        <div class="edu__grid">
+          <div class="edu__diplomas reveal">
+            <div class="edu-card">
+              <div class="edu-card__year">2016 — 2017</div>
+              <div class="edu-card__content">
+                <h3 class="edu-card__title">Professional Bachelor's degree · Computer Systems &amp; Software</h3>
+                <div class="edu-card__school">University of Lille · DA2I track</div>
+              </div>
+            </div>
+            <div class="edu-card">
+              <div class="edu-card__year">2014 — 2016</div>
+              <div class="edu-card__content">
+                <h3 class="edu-card__title">BTS (2-year higher national diploma) · IT Services for Organisations</h3>
+                <div class="edu-card__school">Lycée Gaston Berger · Lille</div>
+              </div>
+            </div>
+          </div>
+          <div class="edu__langs reveal">
+            <h3 class="edu__langs-title">Languages</h3>
+            <div class="lang-item">
+              <div class="lang-item__info">
+                <span class="lang-flag">🇫🇷</span>
+                <span class="lang-name">French</span>
+                <span class="lang-level">Native</span>
+              </div>
+              <div class="lang-bar"><div class="lang-bar__fill" style="--w:100%"></div></div>
+            </div>
+            <div class="lang-item">
+              <div class="lang-item__info">
+                <span class="lang-flag">🇬🇧</span>
+                <span class="lang-name">English</span>
+                <span class="lang-level">Fluent (C1)</span>
+              </div>
+              <div class="lang-bar"><div class="lang-bar__fill" style="--w:85%"></div></div>
+            </div>
+            <div class="lang-item">
+              <div class="lang-item__info">
+                <span class="lang-flag">🇰🇷</span>
+                <span class="lang-name">Korean</span>
+                <span class="lang-level">Basic</span>
+              </div>
+              <div class="lang-bar"><div class="lang-bar__fill" style="--w:20%"></div></div>
+            </div>
+            <h3 class="edu__langs-title edu__interests-title">Interests</h3>
+            <p class="interests__lead">Sport 2–3 times a week</p>
+            <div class="skill-tags">
+              <span class="skill-tag">🏊 Swimming</span>
+              <span class="skill-tag">⚽ Five-a-side football</span>
+              <span class="skill-tag">🏀 Basketball</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section section--contact" id="contact">
+      <div class="container">
+        <div class="contact__inner reveal">
+          <div class="section__header">
+            <span class="section__tag">Contact</span>
+            <h2 class="section__title">Let's work together</h2>
+            <p class="section__desc">Got a Java/Spring project or a freelance mission? I reply within 24 hours.</p>
+          </div>
+          <div class="contact__actions">
+            <a href="mailto:bonte_antoine@hotmail.com" class="btn btn--primary btn--lg">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+              bonte_antoine@hotmail.com
+            </a>
+            <a href="https://www.linkedin.com/in/antoine-bonte" target="_blank" rel="noopener" class="btn btn--ghost btn--lg">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+              LinkedIn
+            </a>
+          </div>
+          <div class="contact__info">
+            <span>📍 Lille, France</span>
+            <span>🟢 Available for new missions</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="nav__logo">
+        <span class="logo-bracket">&lt;</span>AB<span class="logo-bracket">/&gt;</span>
+      </div>
+      <p class="footer__copy">© 2026 Antoine Bonte · Java / Spring Engineer · Lille</p>
+      <div class="footer__links">
+        <a href="https://www.linkedin.com/in/antoine-bonte" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/BonteAntoine" target="_blank" rel="noopener">GitHub</a>
+        <a href="mailto:bonte_antoine@hotmail.com">Email</a>
+      </div>
+    </div>
+  </footer>
+
+  <a href="#hero" class="back-to-top" id="backToTop" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M17 14l-5-5-5 5"/></svg>
+  </a>
+
+  <script src="../script.js"></script>
+</body>
+</html>

@@ -4,7 +4,10 @@
 
 /* ── TYPING ANIMATION ─────────────────────────────── */
 const typedEl = document.getElementById('typedText');
-const phrases = ['Java / Spring', 'Backend Full-Cycle', 'Microservices', 'Cloud GCP', 'E-Commerce'];
+// Phrases can be overridden per page (e.g. English version) via data-phrases="a|b|c"
+const phrases = typedEl.dataset.phrases
+  ? typedEl.dataset.phrases.split('|')
+  : ['Java / Spring', 'Backend Full-Cycle', 'Microservices', 'Cloud GCP', 'E-Commerce'];
 let phraseIndex = 0;
 let charIndex = 0;
 let isDeleting = false;
@@ -113,10 +116,28 @@ backToTop.addEventListener('click', e => {
 });
 
 /* ── PRINT / PDF CV ───────────────────────────────── */
+// Freeze the typed role on a complete phrase so the PDF never shows a half-typed word
+function prepareForPrint() {
+  clearTimeout(typingTimer);
+  typedEl.textContent = phrases[0];
+  document.querySelectorAll('.reveal').forEach(el => el.classList.add('visible'));
+}
+
+function resumeAfterPrint() {
+  clearTimeout(typingTimer);
+  phraseIndex = 0;
+  charIndex = phrases[0].length;
+  isDeleting = true;
+  typingTimer = setTimeout(type, 2200);
+}
+
+window.addEventListener('beforeprint', prepareForPrint);
+window.addEventListener('afterprint', resumeAfterPrint);
+
 const printBtn = document.getElementById('printCv');
 if (printBtn) {
   printBtn.addEventListener('click', () => {
-    document.querySelectorAll('.reveal').forEach(el => el.classList.add('visible'));
+    prepareForPrint();
     window.print();
   });
 }
