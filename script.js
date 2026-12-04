@@ -4,7 +4,7 @@
 
 /* ── TYPING ANIMATION ─────────────────────────────── */
 const typedEl = document.getElementById('typedText');
-const phrases = ['Java / Spring', 'Spring Boot', 'E-Commerce', 'Microservices', 'Java / Spring'];
+const phrases = ['Java / Spring', 'Backend Full-Cycle', 'Microservices', 'Cloud GCP', 'E-Commerce'];
 let phraseIndex = 0;
 let charIndex = 0;
 let isDeleting = false;
@@ -111,3 +111,12 @@ backToTop.addEventListener('click', e => {
   e.preventDefault();
   window.scrollTo({ top: 0, behavior: 'smooth' });
 });
+
+/* ── PRINT / PDF CV ───────────────────────────────── */
+const printBtn = document.getElementById('printCv');
+if (printBtn) {
+  printBtn.addEventListener('click', () => {
+    document.querySelectorAll('.reveal').forEach(el => el.classList.add('visible'));
+    window.print();
+  });
+}
