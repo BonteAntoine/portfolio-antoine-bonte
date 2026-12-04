@@ -118,7 +118,7 @@
               Mon profil est <strong>full-cycle</strong> : au-delà du développement pur, j'analyse les besoins fonctionnels (rôle BA), je valide les livrables (QA), j'assure le RUN en production, et je suis souvent sollicité comme référent technique sur le périmètre et contribue à la montée en contexte de l'équipe via la revue de code et le partage de connaissances. Un rôle rare pour un ingénieur backend.
             </p>
             <p>
-              Actuellement en mission freelance chez <strong>Kiabi</strong>, j'ai contribué à des projets d'envergure internationale — lancement en 8 pays, refonte quasi-intégrale du <strong>programme de fidélité Kiaber</strong> (architecture GraphQL multi-couches, intégration Reach5), intégration d'un orchestrateur de paiement générant <strong>3,7M€ de gain CA par an</strong>, conformité RGPD/MFA — tout en maintenant un rythme de livraison exemplaire.
+              Actuellement en mission freelance chez <strong>Kiabi</strong>, j'ai contribué à des projets d'envergure internationale — lancement en 8 pays, refonte quasi-intégrale du <strong>programme de fidélité Kiaber</strong> (architecture GraphQL multi-couches, intégration Reach5), intégration d'un orchestrateur de paiement générant <strong>3,7M€ de gain CA par an</strong>, conformité RGPD/MFA, pilotage de bout en bout du projet transverse <strong>Pixel</strong> (consentement &amp; newsletter) et sécurisation des données personnelles dans les logs de production — tout en maintenant un rythme de livraison exemplaire.
             </p>
             <p>
               Reconnu pour ma réactivité et ma capacité à m'approprier rapidement de nouveaux sujets, je contribue à la dynamique d'équipe sans chercher à m'imposer. J'apprécie transmettre, débloquer des points techniques et pousser pour que les bons choix l'emportent — tout en sachant rester à ma place de développeur backend dans un collectif.
@@ -175,6 +175,8 @@
               <span class="skill-tag">JUnit</span>
               <span class="skill-tag">Mockito</span>
               <span class="skill-tag">Spring Test</span>
+              <span class="skill-tag">WireMock</span>
+              <span class="skill-tag">Circuit breaker / résilience</span>
               <span class="skill-tag">JSP</span>
             </div>
           </div>
@@ -189,6 +191,8 @@
               <span class="skill-tag skill-tag--primary">ArgoCD</span>
               <span class="skill-tag skill-tag--primary">GitLab CI/CD</span>
               <span class="skill-tag">Docker</span>
+              <span class="skill-tag">GCP (Cloud Functions, Storage, Pub/Sub)</span>
+              <span class="skill-tag">Infrastructure as Code</span>
               <span class="skill-tag">Git / GitHub / GitLab</span>
               <span class="skill-tag">Environnements éphémères</span>
               <span class="skill-tag">TeamCity</span>
@@ -205,6 +209,8 @@
               <span class="skill-tag skill-tag--orange">SAP Commerce Cloud</span>
               <span class="skill-tag skill-tag--orange">Hybris 4.3 → 20.11</span>
               <span class="skill-tag">Reach5 (SSO/Identity)</span>
+              <span class="skill-tag">Selligent (CRM)</span>
+              <span class="skill-tag">Phrase (i18n)</span>
               <span class="skill-tag">Spartacus</span>
               <span class="skill-tag">SmartEdit / WCMS</span>
               <span class="skill-tag">ImpEx</span>
@@ -221,7 +227,8 @@
             </div>
             <h3 class="skill-category__title">Monitoring &amp; Qualité</h3>
             <div class="skill-tags">
-              <span class="skill-tag">Datadog</span>
+              <span class="skill-tag">Datadog (APM, Logs, RUM)</span>
+              <span class="skill-tag">Sécurité / RGPD des logs</span>
               <span class="skill-tag">Kibana</span>
               <span class="skill-tag">SonarQube</span>
               <span class="skill-tag">Postman</span>
@@ -312,6 +319,10 @@
                     <div class="kpi-card__label">emails vérifiés post-MFA</div>
                   </div>
                   <div class="kpi-card">
+                    <div class="kpi-card__value">~120k€</div>
+                    <div class="kpi-card__label">plus-value / mois (FR) — transformation clients → membres</div>
+                  </div>
+                  <div class="kpi-card">
                     <div class="kpi-card__value">1j4h</div>
                     <div class="kpi-card__label">vs 1 sem 3j estimé (KSS-205)</div>
                   </div>
@@ -372,7 +383,55 @@
                       <li>Fonctionnalité <strong>"En Famille Plus"</strong> : réduction dans le tunnel, création de famille, retours en magasin</li>
                       <li>Revue et conception technique en équipe — réflexion sur l'implémentation des hooks et des flux inter-services</li>
                     </ul>
-                    <p style="margin-top:8px">Souscriptions enregistrées dès les premières minutes d'activation — projet salué jusqu'au PDG de Kiabi.</p>
+                    <p style="margin-top:8px">Souscriptions enregistrées dès les premières minutes d'activation — projet salué jusqu'au PDG de Kiabi. La transformation clients → membres représente <strong>~120 k€/mois de plus-value sur la France</strong>, un client devenu membre dépensant en moyenne <strong>+50€/an</strong>.</p>
+                  </div>
+
+                  <div class="project-card project-card--highlight">
+                    <div class="project-card__header">
+                      <span class="project-card__icon">📡</span>
+                      <div>
+                        <div class="project-card__name">Pixel — Consentement tracking email &amp; opt-in newsletter</div>
+                        <div class="project-card__impact">Pilotage de bout en bout · 6 services impactés · Recette transverse multi-équipes · Multi-pays</div>
+                      </div>
+                    </div>
+                    <p>Projet transverse de collecte du consentement au tracking email et de l'opt-in newsletter, synchronisé vers le CRM (Selligent) via l'API client du référentiel. Au-delà du développement, j'ai porté le sujet <strong>de bout en bout</strong> — un rôle qui dépasse normalement celui du développeur, salué par l'équipe et le management.</p>
+                    <ul class="project-card__list">
+                      <li>Développements sur <strong>6 composants</strong> : API e-customer, BFF b-account, fronts account &amp; catalogue, configuration Kustomize, webhooks d'authentification Reach5</li>
+                      <li>Coordination des équipes CRM, Métier, Juridique, Checkout et App lors des ateliers et de la <strong>recette transverse</strong></li>
+                      <li>Traductions de l'ensemble des pays via Phrase, préparation du plan de migration des données (import Reach5 depuis GCP, règles par pays)</li>
+                      <li>Gestion des MEP : revert maîtrisé puis réintégration propre de 3 services pour respecter le calendrier de livraison</li>
+                    </ul>
+                  </div>
+
+                  <div class="project-card">
+                    <div class="project-card__header">
+                      <span class="project-card__icon">🛡️</span>
+                      <div>
+                        <div class="project-card__name">Sécurité &amp; RGPD — Protection des données personnelles</div>
+                        <div class="project-card__impact">11 services audités · Obfuscation PII en production · Datadog logs &amp; RUM</div>
+                      </div>
+                    </div>
+                    <p>Prise en charge de tickets de sécurité visant à supprimer toute donnée personnelle (email, adresse, téléphone, tokens) des logs et de l'observabilité.</p>
+                    <ul class="project-card__list">
+                      <li><strong>5 Cloud Functions GCP</strong> d'événements de commande : masquage des payloads via patterns de logs personnalisés en <strong>Infrastructure as Code</strong>, déployé en production</li>
+                      <li>Audit et correction des logs sur <strong>6 microservices</strong> (e-customer, e-messaging, e-dataprivacy, référentiel client, account, b-account)</li>
+                      <li>Analyse <strong>Datadog RUM</strong> : identification de données sensibles transitant dans les URLs et préconisations</li>
+                    </ul>
+                  </div>
+
+                  <div class="project-card">
+                    <div class="project-card__header">
+                      <span class="project-card__icon">🚨</span>
+                      <div>
+                        <div class="project-card__name">RUN — Analyse et résolution d'incidents de production</div>
+                        <div class="project-card__impact">Root cause en quelques heures · Mitigation immédiate + correctif pérenne</div>
+                      </div>
+                    </div>
+                    <ul class="project-card__list">
+                      <li><strong>Compte client / tunnel de commande</strong> : identification d'un écart de format de date entre production et recette chez un partenaire, ayant ouvert le <strong>circuit breaker</strong> (mode dégradé). Correctif reproduit et validé via <strong>WireMock</strong> (simulation 503), livré pour débloquer l'équipe Checkout</li>
+                      <li><strong>Flux CRM partenaire</strong> : analyse d'un compteur en anomalie impactant les exports, origine identifiée dans une livraison antérieure, mitigation en production puis correctif durable sur l'API e-partner, MEP tracée au registre des changements</li>
+                      <li><strong>E-messaging</strong> : correction des emails transactionnels Click &amp; Collect multi-pays (templates Totem) et migration vers l'<strong>API Store V3</strong> avec décommissionnement de la V1</li>
+                    </ul>
                   </div>
 
                 </div>
@@ -382,9 +441,11 @@
                 <ul class="exp-card__achievements">
                   <li>Analyse fonctionnelle : lecture des besoins PM, rédaction des specs techniques dans les tickets, préparation des Backlog Refinements pour l'équipe</li>
                   <li>QA : recette sur environnements éphémères, validation UAT / staging, tests API (Postman / Bruno)</li>
-                  <li>RUN : analyse d'incidents production via Datadog / ArgoCD, hotfix, déploiements GitLab CI/CD</li>
+                  <li>RUN : analyse d'incidents production via Datadog (APM, logs, RUM) / ArgoCD, hotfix, déploiements GitLab CI/CD</li>
+                  <li>Préparation et pilotage des MEP : contenu des builds, registre des changements en production, vérifications post-déploiement</li>
+                  <li>Coordination inter-équipes (CRM, Checkout, App, Juridique, partenaires externes) et animation de recettes transverses</li>
                   <li>Documentation technique et fonctionnelle sur Confluence (process MEP, hotfix, préprod, environnements éphémères)</li>
-                  <li>Revue de code : validation des Merge Requests, mentorat — 4 à 5 développeurs qui me sollicitent quotidiennement</li>
+                  <li>Revue de code : validation des Merge Requests (y compris MR de 40 à 60+ fichiers), vigilance sécurité/RGPD, mentorat — 4 à 5 développeurs qui me sollicitent quotidiennement</li>
                   <li>Gestion de branches inter-équipes, pipeline GitLab, Kubernetes / ArgoCD</li>
                   <li>Exchanges bilingues (FR/EN) avec partenaires externes (SDA, XBS, PostNL…)</li>
                 </ul>
@@ -400,6 +461,9 @@
                   <span class="exp-tag">REST / GraphQL</span>
                   <span class="exp-tag">JWT / OIDC</span>
                   <span class="exp-tag">Datadog</span>
+                  <span class="exp-tag">GCP / Cloud Functions</span>
+                  <span class="exp-tag">Infrastructure as Code</span>
+                  <span class="exp-tag">WireMock</span>
                   <span class="exp-tag">Docker</span>
                   <span class="exp-tag">SQL / DBeaver</span>
                   <span class="exp-tag">Confluence / JIRA</span>
@@ -529,16 +593,16 @@
       <div class="container">
         <div class="section__header reveal">
           <span class="section__tag">Veille &amp; Innovation</span>
-          <h2 class="section__title">IA &amp; Création de contenu</h2>
-          <p class="section__desc">La technologie ne s'arrête pas au code. J'explore l'intelligence artificielle comme levier de productivité et de créativité.</p>
+          <h2 class="section__title">IA &amp; Projets open source</h2>
+          <p class="section__desc">La technologie ne s'arrête pas au code. J'explore l'intelligence artificielle comme levier de productivité et de qualité.</p>
         </div>
         <div class="ai__grid">
           <div class="ai__text reveal">
             <div class="ai__icon">
               <svg viewBox="0 0 24 24" width="32" height="32" fill="currentColor"><path d="M20 2H4c-1.1 0-2 .9-2 2v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm-2 12H6v-2h12v2zm0-3H6V9h12v2zm0-3H6V6h12v2z"/></svg>
             </div>
-            <h3>Créateur de contenu IA</h3>
-            <p>En partenariat avec <strong>Claude (Anthropic)</strong> via la plateforme Cowork, j'ai créé et anime une chaîne YouTube dédiée à l'intelligence artificielle. Cette démarche reflète ma volonté de rester à la pointe des nouvelles technologies.</p>
+            <h3>IA appliquée au développement</h3>
+            <p>J'intègre l'IA générative (<strong>Claude</strong>, <strong>Gemini</strong>) dans mon quotidien d'ingénieur : analyse de code, revue, documentation et prototypage. Je publie en open source des projets Java/Spring pour rester à la pointe des nouvelles technologies.</p>
             <h4 style="color:var(--text);margin:16px 0 8px;font-size:0.95rem;">Compétences IA actuelles</h4>
             <ul class="ai__list">
               <li>Prompt engineering — conception et optimisation de prompts</li>
@@ -568,10 +632,6 @@
               <li>LangChain4j — framework LLM pour Java</li>
               <li>RAG (Retrieval-Augmented Generation)</li>
             </ul>
-            <a href="https://www.youtube.com/@felinfacts/shorts" target="_blank" rel="noopener" class="btn btn--primary ai__cta" style="margin-top:20px;">
-              <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M10 15l5.19-3L10 9v6m11.56-7.83c.13.47.22 1.1.28 1.9.07.8.1 1.49.1 2.09L22 12c0 1.86-.14 3.23-.44 4.17-.27.86-.91 1.5-1.77 1.77-.47.13-1.33.22-2.65.28-1.3.07-2.49.1-3.59.1L12 18c-3.19 0-5.17-.14-6.17-.44-.86-.27-1.5-.91-1.77-1.77-.13-.47-.22-1.1-.28-1.9-.07-.8-.1-1.49-.1-2.09L4 12c0-1.86.14-3.23.44-4.17.27-.86.91-1.5 1.77-1.77.47-.13 1.33-.22 2.65-.28 1.3-.07 2.49-.1 3.59-.1L12 6c3.19 0 5.17.14 6.17.44.86.27 1.5.91 1.77 1.77z"/></svg>
-              Voir la chaîne YouTube
-            </a>
           </div>
           <div class="ai__visual reveal">
             <!-- Spring Boot Production Starter Card -->
@@ -627,44 +687,6 @@
                 <div class="yt-stat"><span class="yt-stat__num">Spring AI</span><span class="yt-stat__label">1.0.0</span></div>
                 <div class="yt-stat__sep"></div>
                 <div class="yt-stat"><span class="yt-stat__num">Claude</span><span class="yt-stat__label">Haiku 4.5</span></div>
-              </div>
-            </a>
-
-            <a href="https://www.youtube.com/@felinfacts/shorts" target="_blank" rel="noopener" class="yt-card">
-              <div class="yt-card__thumb">
-                <div class="yt-card__play">
-                  <svg viewBox="0 0 24 24" width="48" height="48" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
-                </div>
-                <div class="yt-card__overlay"><span>@felinfacts</span></div>
-              </div>
-              <div class="yt-card__info">
-                <div class="yt-card__channel">
-                  <div class="yt-card__avatar">AB</div>
-                  <div>
-                    <div class="yt-card__name">FélinFacts</div>
-                    <div class="yt-card__sub">Chaîne IA · Créée avec Claude Cowork</div>
-                  </div>
-                </div>
-                <div class="yt-card__tag">
-                  <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M10 15l5.19-3L10 9v6m11.56-7.83c.13.47.22 1.1.28 1.9.07.8.1 1.49.1 2.09L22 12c0 1.86-.14 3.23-.44 4.17-.27.86-.91 1.5-1.77 1.77-.47.13-1.33.22-2.65.28-1.3.07-2.49.1-3.59.1L12 18c-3.19 0-5.17-.14-6.17-.44-.86-.27-1.5-.91-1.77-1.77-.13-.47-.22-1.1-.28-1.9-.07-.8-.1-1.49-.1-2.09L4 12c0-1.86.14-3.23.44-4.17.27-.86.91-1.5 1.77-1.77.47-.13 1.33-.22 2.65-.28 1.3-.07 2.49-.1 3.59-.1L12 6c3.19 0 5.17.14 6.17.44.86.27 1.5.91 1.77 1.77z"/></svg>
-                  YouTube Shorts
-                </div>
-              </div>
-              <div class="yt-card__stats">
-                <div class="yt-stat">
-                  <span class="yt-stat__num">220+</span>
-                  <span class="yt-stat__label">vidéos</span>
-                </div>
-                <div class="yt-stat__sep"></div>
-                <div class="yt-stat">
-                  <span class="yt-stat__num">1 / jour</span>
-                  <span class="yt-stat__label">cadence</span>
-                </div>
-                <div class="yt-stat__sep"></div>
-                <div class="yt-stat">
-                  <span class="yt-stat__num">9h00</span>
-                  <span class="yt-stat__label">publication automatisée</span>
-                </div>
               </div>
             </a>
           </div>
@@ -764,7 +786,6 @@
       <p class="footer__copy">© 2026 Antoine Bonte · Ingénieur Java / Spring · Lille</p>
       <div class="footer__links">
         <a href="https://www.linkedin.com/in/antoine-bonte" target="_blank" rel="noopener">LinkedIn</a>
-        <a href="https://www.youtube.com/@felinfacts/shorts" target="_blank" rel="noopener">YouTube</a>
         <a href="mailto:bonte_antoine@hotmail.com">Email</a>
       </div>
     </div>
