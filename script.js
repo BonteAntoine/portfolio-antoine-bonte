@@ -69,6 +69,9 @@ navLinks.querySelectorAll('a').forEach(link => {
 const sections = document.querySelectorAll('section[id]');
 const navLinkEls = document.querySelectorAll('.nav__link');
 
+// A section is "current" when it crosses a thin band at 45% of the viewport height.
+// (A visibility ratio such as threshold 0.4 can never be reached by sections taller
+// than ~2.5 screens: Experience, and AI & Projects since the ZANSHIN case study.)
 const sectionObserver = new IntersectionObserver(entries => {
   entries.forEach(entry => {
     if (entry.isIntersecting) {
@@ -78,7 +81,7 @@ const sectionObserver = new IntersectionObserver(entries => {
       });
     }
   });
-}, { threshold: 0.4 });
+}, { rootMargin: '-45% 0px -55% 0px' });
 
 sections.forEach(s => sectionObserver.observe(s));
 

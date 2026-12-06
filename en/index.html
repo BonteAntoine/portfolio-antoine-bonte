@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="description" content="Antoine Bonte — Full-cycle Java / Spring engineer with 9+ years of experience. High-traffic e-commerce microservices, 8 countries, GCP, €3.7M/year revenue impact. Freelance, based in Lille, France." />
-  <meta name="keywords" content="Java engineer, Spring Boot, freelance backend developer, Lille, France, microservices, GCP, Kubernetes, ArgoCD, GraphQL, Reach5, e-commerce, Kiabi" />
+  <meta name="keywords" content="Java engineer, Spring Boot, freelance backend developer, Lille, France, microservices, GCP, Kubernetes, ArgoCD, GraphQL, Reach5, e-commerce, Kiabi, generative AI, Claude Code, AI agents" />
   <meta name="author" content="Antoine Bonte" />
   <meta property="og:title" content="Antoine Bonte | Full-Cycle Java / Spring Engineer" />
   <meta property="og:description" content="9+ years of Java/Spring. 3+ years at Kiabi: loyalty, payments, orders, GDPR, 8 countries. €3.7M/year revenue impact. Available for freelance missions." />
@@ -18,7 +18,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="../style.css" />
+  <link rel="stylesheet" href="../style.css?v=20261206" />
 </head>
 <body>
 
@@ -130,6 +130,7 @@
   <span class="c-key">"prodDeployments"</span><span class="c-pun">:</span> <span class="c-str">"100+, no regressions"</span><span class="c-pun">,</span>
   <span class="c-key">"commits"</span><span class="c-pun">:</span> <span class="c-str">"3,600+ across 32 repos"</span><span class="c-pun">,</span>
   <span class="c-key">"ai"</span><span class="c-pun">: [</span><span class="c-str">"Claude Code"</span><span class="c-pun">,</span> <span class="c-str">"Gemini"</span><span class="c-pun">,</span> <span class="c-str">"MCP"</span><span class="c-pun">],</span>
+  <span class="c-key">"sideProject"</span><span class="c-pun">:</span> <span class="c-str">"ZANSHIN, Steam game (2027)"</span><span class="c-pun">,</span>
   <span class="c-key">"available"</span><span class="c-pun">:</span> <span class="c-num">true</span>
 <span class="c-pun">}</span></pre>
           </div>
@@ -159,7 +160,7 @@
               For more than 3 years at <strong>Kiabi</strong>, I have carried the backend of the <strong>loyalty programme</strong> from launch to multi-country rollout, and contributed to the payment orchestrator <strong>(+€3.7M revenue/year)</strong>, the <strong>Switzerland</strong> launch, <strong>MFA</strong> for 2M+ customers and <strong>GDPR/CNIL</strong> compliance for consents and logs.
             </p>
             <p>
-              Known for my efficiency and analytical skills, I often deliver well under estimates and I'm especially strong in production support, where fast diagnosis makes the difference. As the longest-serving member of the squad, I carry the project's history and context. I use AI every day to move faster without compromising on quality.
+              Known for my efficiency and analytical skills, I often deliver well under estimates and I'm especially strong in production support, where fast diagnosis makes the difference. As the longest-serving member of the squad, I carry the project's history and context. I use AI every day to move faster without compromising on quality. In my spare time, I'm building <strong>ZANSHIN</strong>, a Steam game coded with AI agents.
             </p>
           </div>
           <div class="about__cards reveal">
@@ -303,6 +304,26 @@
               <span class="skill-tag">Phrase (i18n)</span>
               <span class="skill-tag">Forter · Prediggo</span>
               <span class="skill-tag">Front-end: React, Next.js, TypeScript</span>
+            </div>
+          </div>
+
+          <div class="skill-category skill-category--wide reveal">
+            <div class="skill-category__icon skill-category__icon--green">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><path d="M19 9l1.25-2.75L23 5l-2.75-1.25L19 1l-1.25 2.75L15 5l2.75 1.25L19 9zm-7.5.5L9 4 6.5 9.5 1 12l5.5 2.5L9 20l2.5-5.5L17 12l-5.5-2.5zM19 15l-1.25 2.75L15 19l2.75 1.25L19 23l1.25-2.75L23 19l-2.75-1.25L19 15z"/></svg>
+            </div>
+            <h3 class="skill-category__title">Generative AI &amp; agents</h3>
+            <div class="skill-tags">
+              <span class="skill-tag skill-tag--primary">Claude Code</span>
+              <span class="skill-tag skill-tag--primary">Gemini (Enterprise, CLI)</span>
+              <span class="skill-tag skill-tag--primary">MCP</span>
+              <span class="skill-tag skill-tag--primary">Coding agents</span>
+              <span class="skill-tag">Context engineering (CLAUDE.md, memory)</span>
+              <span class="skill-tag">Skills · hooks · sub-agents</span>
+              <span class="skill-tag">Multi-agent workflows</span>
+              <span class="skill-tag">Spring AI</span>
+              <span class="skill-tag">Prompt engineering</span>
+              <span class="skill-tag">AI-assisted testing &amp; code review</span>
+              <span class="skill-tag">ChatGPT</span>
             </div>
           </div>
 
@@ -752,9 +773,80 @@
       <div class="container">
         <div class="section__header reveal">
           <span class="section__tag">Tech watch &amp; innovation</span>
-          <h2 class="section__title">AI &amp; open-source projects</h2>
+          <h2 class="section__title">AI &amp; projects</h2>
           <p class="section__desc">I use AI as a lever for productivity and quality, both at work and on my personal projects.</p>
         </div>
+
+        <!-- CASE STUDY: ZANSHIN -->
+        <article class="case reveal" id="zanshin">
+          <div class="case__media">
+            <a class="case__cover" href="https://store.steampowered.com/app/5012150/ZANSHIN/" target="_blank" rel="noopener" aria-label="ZANSHIN on Steam">
+              <img src="../zanshin/capsule.jpg" alt="ZANSHIN — a paper rōnin facing a demon sun" width="1232" height="706" loading="lazy" />
+              <span class="case__badge"><span class="badge__dot"></span>On Steam · release planned for 2027</span>
+            </a>
+            <div class="case__shots">
+              <div class="case__shot"><img src="../zanshin/okami.jpg" alt="Fight against ŌKAMI, the divine wolf" width="640" height="360" loading="lazy" /></div>
+              <div class="case__shot"><img src="../zanshin/sakura.jpg" alt="Fight against SAKURA and her sword spirals" width="640" height="360" loading="lazy" /></div>
+              <div class="case__shot"><img src="../zanshin/ryu.jpg" alt="Fight against RYŪ, the celestial dragon" width="640" height="360" loading="lazy" /></div>
+            </div>
+          </div>
+          <div class="case__body">
+            <span class="case__eyebrow">Personal project · Case study</span>
+            <h3 class="case__title">ZANSHIN — a Steam game built with AI agents</h3>
+            <p>An ink-painted ninja boss rush: 29 bosses, a roguelike mode, a survival mode and local versus for up to four players on one screen. I handle the design, direction and validation on my own; the code is written with <strong>Claude Code</strong> under my rules, in plain JavaScript with no game engine.</p>
+            <p class="case__status">Public Steam page · closed playtest in progress</p>
+            <div class="case__actions">
+              <a class="btn btn--primary" href="https://store.steampowered.com/app/5012150/ZANSHIN/" target="_blank" rel="noopener">View on Steam</a>
+              <a class="btn btn--ghost" href="https://www.youtube.com/watch?v=VBgAxwArYps" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+                Trailer
+              </a>
+              <a class="case__link" href="https://www.youtube.com/@ZanshinGameStudio" target="_blank" rel="noopener">YouTube channel →</a>
+            </div>
+            <p class="print-only">Public Steam page, release planned for 2027 · <a href="https://store.steampowered.com/app/5012150/ZANSHIN/">store.steampowered.com/app/5012150</a> · <a href="https://www.youtube.com/@ZanshinGameStudio">youtube.com/@ZanshinGameStudio</a></p>
+          </div>
+          <div class="case__method">
+            <div class="kpi-grid case__kpis">
+              <div class="kpi-card">
+                <div class="kpi-card__value">29</div>
+                <div class="kpi-card__label">bosses, each with its own mechanic</div>
+              </div>
+              <div class="kpi-card">
+                <div class="kpi-card__value">160k</div>
+                <div class="kpi-card__label">lines of JavaScript, no game engine</div>
+              </div>
+              <div class="kpi-card">
+                <div class="kpi-card__value">523</div>
+                <div class="kpi-card__label">automated test suites</div>
+              </div>
+              <div class="kpi-card">
+                <div class="kpi-card__value">6 months</div>
+                <div class="kpi-card__label">from first prototype to public Steam page</div>
+              </div>
+            </div>
+            <h4 class="projects-title">How I work with AI agents</h4>
+            <ul class="case__list">
+              <li><strong>Framing.</strong> A project brief (CLAUDE.md), non-negotiable rules and a memory of 200+ decision notes<span class="print-hide">: every agent session starts from the right context</span>.</li>
+              <li><strong>Testing.</strong> Every fix ships with its regression test: 523 suites<span class="print-hide"> (106,000 lines)</span>, mutation testing and a bot player<span class="print-hide"> that measures boss difficulty</span>.</li>
+              <li><strong>Verifying.</strong> Measure before you believe: rendering checked in an agent-driven browser<span class="print-hide">, performance probes, executable verified before every Steam upload</span>.</li>
+              <li><strong>Orchestrating.</strong> Multi-agent workflows (implementer, sceptic, fixer) for large changes<span class="print-hide">, weighed against their token cost</span>.</li>
+              <li><strong>Shipping.</strong> Electron packaging, Steamworks integration, localisation in 3 languages<span class="print-hide"> (FR, EN, 中文)</span>, Steam page, trailer<span class="print-hide"> and Shorts edited by scripts (Python, ffmpeg)</span>.</li>
+              <li><strong>Deciding.</strong> AI proposes, I decide: game design, art direction and in-game validation<span class="print-hide">, controller in hand</span>.</li>
+            </ul>
+            <div class="exp-card__tags">
+              <span class="exp-tag exp-tag--primary">Claude Code</span>
+              <span class="exp-tag exp-tag--primary">JavaScript</span>
+              <span class="exp-tag exp-tag--primary">Canvas 2D</span>
+              <span class="exp-tag">Web Audio</span>
+              <span class="exp-tag">Electron</span>
+              <span class="exp-tag">Steamworks</span>
+              <span class="exp-tag">Node.js</span>
+              <span class="exp-tag">Python</span>
+              <span class="exp-tag">ffmpeg</span>
+            </div>
+          </div>
+        </article>
+
         <div class="ai__grid">
           <div class="ai__text reveal">
             <div class="ai__icon">
@@ -908,6 +1000,7 @@
               <span class="skill-tag">🏊 Swimming</span>
               <span class="skill-tag">⚽ Five-a-side football</span>
               <span class="skill-tag">🏀 Basketball</span>
+              <span class="skill-tag">🎮 Game development (ZANSHIN)</span>
             </div>
           </div>
         </div>
@@ -961,6 +1054,6 @@
     <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M17 14l-5-5-5 5"/></svg>
   </a>
 
-  <script src="../script.js"></script>
+  <script src="../script.js?v=20261206"></script>
 </body>
 </html>

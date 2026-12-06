@@ -1475,3 +1475,192 @@ a.nav__lang-opt:hover { color: var(--text); background: var(--surface-2); }
 
 /* EN: typed specialty comes before the static word ("Java / Spring Engineer") */
 .hero__role--suffix .hero__cursor { margin-left: -8px; }
+
+/* ══════════════════════ COMPÉTENCES : CARTE PLEINE LARGEUR ══ */
+.skill-category--wide { grid-column: 1 / -1; }
+
+/* ══════════════════════ ÉTUDE DE CAS — ZANSHIN ══ */
+/* No transition on .case itself: it would override the .reveal fade declared above. */
+.print-only { display: none; }
+
+.case {
+  display: grid;
+  grid-template-columns: minmax(0, 1.12fr) minmax(0, 1fr);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow);
+  margin-bottom: 72px;
+}
+
+.case__media {
+  display: flex;
+  flex-direction: column;
+  background: #0A0508;
+  border-right: 1px solid var(--border);
+}
+.case__cover {
+  position: relative;
+  display: block;
+  overflow: hidden;
+}
+.case__cover img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1232 / 706;
+  object-fit: cover;
+  transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.case__cover:hover img { transform: scale(1.03); }
+.case__badge {
+  position: absolute;
+  top: 14px; left: 14px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 13px;
+  border-radius: 100px;
+  background: rgba(8, 13, 23, 0.82);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  color: #fff;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+.case__shots {
+  flex: 1 1 auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1px;
+  background: var(--border);
+  border-top: 1px solid var(--border);
+}
+.case__shot {
+  position: relative;
+  min-height: 108px;
+  overflow: hidden;
+  background: #0A0508;
+}
+.case__shot img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.case__body {
+  display: flex;
+  flex-direction: column;
+  padding: 32px 34px;
+}
+.case__eyebrow {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--orange);
+  margin-bottom: 10px;
+}
+.case__title {
+  font-size: 1.4rem;
+  font-weight: 800;
+  line-height: 1.25;
+  letter-spacing: -0.02em;
+  color: var(--text);
+  margin-bottom: 14px;
+}
+.case__body p {
+  font-size: 0.93rem;
+  color: var(--text-muted);
+  margin-bottom: 12px;
+}
+.case__body strong { color: var(--text); }
+.case__body .case__status {
+  font-family: var(--mono);
+  font-size: 0.74rem;
+  color: var(--text-dim);
+  margin-bottom: 22px;
+}
+.case__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin-top: auto;
+}
+.case__actions .btn { padding: 9px 16px; font-size: 0.84rem; }
+.case__link {
+  margin-left: 6px;
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: var(--blue);
+  white-space: nowrap;
+  transition: color var(--transition);
+}
+.case__link:hover { color: #82BEFF; }
+
+.case__method {
+  grid-column: 1 / -1;
+  padding: 26px 34px 30px;
+  border-top: 1px solid var(--border);
+  background: rgba(255, 255, 255, 0.015);
+}
+.case__kpis { margin: 0 0 26px; }
+.case__method .projects-title { margin: 0 0 14px; }
+.case__list {
+  list-style: none;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px 40px;
+  margin-bottom: 22px;
+}
+.case__list li {
+  position: relative;
+  padding-left: 16px;
+  font-size: 0.88rem;
+  line-height: 1.6;
+  color: var(--text-muted);
+}
+.case__list li::before {
+  content: '▸';
+  position: absolute;
+  left: 0;
+  color: var(--blue);
+  font-size: 0.8rem;
+}
+.case__list strong { color: var(--text); }
+
+@media (max-width: 900px) {
+  .case { grid-template-columns: 1fr; margin-bottom: 56px; }
+  .case__media { border-right: none; border-bottom: 1px solid var(--border); }
+  .case__shot { min-height: 96px; }
+  .case__list { grid-template-columns: 1fr; }
+}
+@media (max-width: 600px) {
+  .case__body { padding: 24px 20px; }
+  .case__method { padding: 22px 20px 24px; }
+  .case__title { font-size: 1.2rem; }
+  .case__shot { min-height: 72px; }
+  .case__actions .btn { flex: 1 1 auto; justify-content: center; }
+}
+
+@media print {
+  .print-only { display: block !important; }
+  .case { display: block; margin-bottom: 10px; border: 1px solid var(--border); border-radius: var(--radius); }
+  .case__media, .case__actions { display: none !important; }
+  .case__body { display: block; padding: 8px 12px 0; }
+  .case__eyebrow { font-size: 7pt; margin-bottom: 2px; }
+  .case__title { font-size: 11pt; margin-bottom: 4px; }
+  .case__body p { font-size: 8.5pt; margin-bottom: 4px; }
+  .case__body .case__status { display: none; }
+  .case__body .print-only { font-size: 8pt; }
+  .case__method { padding: 2px 12px 8px; border-top: none; background: none; }
+  .case__kpis { margin: 6px 0 8px; }
+  .case__method .projects-title { margin: 6px 0 4px; }
+  .case__list { grid-template-columns: 1fr; gap: 2px; margin-bottom: 0; }
+  .case__list li { font-size: 8.5pt; line-height: 1.4; padding-left: 12px; break-inside: avoid; }
+  .case__body, .case__kpis { break-inside: avoid; }
+  /* keep the section title with the case study: no orphan heading at a page bottom */
+  #ai .section__header { break-after: avoid; }
+}
